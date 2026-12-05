@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-11-28T12:14:48.207Z",
+ "generatedAt": "2026-12-05T12:30:21.997Z",
  "sourceId": "twelvedata",
  "source": "Twelve Data 1-minute candles (the feed the live app uses)",
  "liveFeed": true,
  "period": {
-  "from": "2026-09-29T11:59:00.000Z",
-  "to": "2026-11-28T11:57:00.000Z"
+  "from": "2026-10-06T12:15:00.000Z",
+  "to": "2026-12-05T12:13:00.000Z"
  },
  "payout": 0.85,
  "breakEven": 0.5405,
- "opportunities": 517668,
+ "opportunities": 517667,
  "minTradesForVerdict": 200,
  "outcomeRule": "Same as the app: entry = open of the candle after the signal candle, expiry = its close; late = one full candle later. Ties refund and are excluded.",
  "data": {
@@ -18,26 +18,26 @@
    "minutesSpanned": 86399,
    "duplicates": 0,
    "invalidRows": 0,
-   "first": "2026-09-29T11:59:00.000Z",
-   "last": "2026-11-28T11:57:00.000Z",
+   "first": "2026-10-06T12:15:00.000Z",
+   "last": "2026-12-05T12:13:00.000Z",
    "feed": {
-    "weekendCandles": 23937,
+    "weekendCandles": 23953,
     "flatCandleShare": 0,
     "continuousOpenShare": 0.0003,
     "openEqualsPrevOpenShare": 0.0005,
-    "openInsidePrevRangeShare": 0.9874,
+    "openInsidePrevRangeShare": 0.9869,
     "closeEqualsOpenTwoAheadShare": 0.0007,
-    "gapOnBodySlope": -0.3669,
-    "medianGapToRange": 0.2804,
+    "gapOnBodySlope": -0.3651,
+    "medianGapToRange": 0.2785,
     "v2GapWithSignal": 0,
-    "v2GapAgainstSignal": 378,
+    "v2GapAgainstSignal": 392,
     "v2GapZero": 0,
     "v2EntryAtSignalClose": {
-     "n": 378,
-     "winRate": 0.2619,
+     "n": 392,
+     "winRate": 0.2577,
      "ci95": [
-      0.2201,
-      0.3085
+      0.2169,
+      0.3032
      ]
     }
    }
@@ -47,26 +47,26 @@
    "minutesSpanned": 86399,
    "duplicates": 0,
    "invalidRows": 0,
-   "first": "2026-09-29T11:59:00.000Z",
-   "last": "2026-11-28T11:57:00.000Z",
+   "first": "2026-10-06T12:15:00.000Z",
+   "last": "2026-12-05T12:13:00.000Z",
    "feed": {
-    "weekendCandles": 23937,
-    "flatCandleShare": 0.006,
-    "continuousOpenShare": 0.0892,
-    "openEqualsPrevOpenShare": 0.0933,
-    "openInsidePrevRangeShare": 0.9862,
-    "closeEqualsOpenTwoAheadShare": 0.1116,
-    "gapOnBodySlope": -0.359,
+    "weekendCandles": 23953,
+    "flatCandleShare": 0.0063,
+    "continuousOpenShare": 0.0898,
+    "openEqualsPrevOpenShare": 0.093,
+    "openInsidePrevRangeShare": 0.9865,
+    "closeEqualsOpenTwoAheadShare": 0.1118,
+    "gapOnBodySlope": -0.3585,
     "medianGapToRange": 0.2727,
     "v2GapWithSignal": 0,
-    "v2GapAgainstSignal": 475,
+    "v2GapAgainstSignal": 478,
     "v2GapZero": 1,
     "v2EntryAtSignalClose": {
-     "n": 465,
-     "winRate": 0.2559,
+     "n": 468,
+     "winRate": 0.2521,
      "ci95": [
-      0.2184,
-      0.2975
+      0.2149,
+      0.2934
      ]
     }
    }
@@ -76,55 +76,55 @@
    "minutesSpanned": 86399,
    "duplicates": 0,
    "invalidRows": 0,
-   "first": "2026-09-29T11:59:00.000Z",
-   "last": "2026-11-28T11:57:00.000Z",
+   "first": "2026-10-06T12:15:00.000Z",
+   "last": "2026-12-05T12:13:00.000Z",
    "feed": {
-    "weekendCandles": 23937,
+    "weekendCandles": 23953,
     "flatCandleShare": 0,
     "continuousOpenShare": 0,
     "openEqualsPrevOpenShare": 0.0003,
-    "openInsidePrevRangeShare": 0.993,
+    "openInsidePrevRangeShare": 0.9928,
     "closeEqualsOpenTwoAheadShare": 0.0004,
-    "gapOnBodySlope": -0.4414,
-    "medianGapToRange": 0.2984,
+    "gapOnBodySlope": -0.4422,
+    "medianGapToRange": 0.2986,
     "v2GapWithSignal": 0,
-    "v2GapAgainstSignal": 259,
+    "v2GapAgainstSignal": 247,
     "v2GapZero": 0,
     "v2EntryAtSignalClose": {
-     "n": 259,
-     "winRate": 0.3127,
+     "n": 247,
+     "winRate": 0.332,
      "ci95": [
-      0.2594,
-      0.3716
+      0.2762,
+      0.3929
      ]
     }
    }
   },
   "EUR/USD": {
-   "candles": 86398,
-   "minutesSpanned": 86399,
+   "candles": 86397,
+   "minutesSpanned": 86398,
    "duplicates": 0,
    "invalidRows": 0,
-   "first": "2026-09-29T11:59:00.000Z",
-   "last": "2026-11-28T11:57:00.000Z",
+   "first": "2026-10-06T12:15:00.000Z",
+   "last": "2026-12-05T12:12:00.000Z",
    "feed": {
-    "weekendCandles": 23937,
+    "weekendCandles": 23952,
     "flatCandleShare": 0.0008,
-    "continuousOpenShare": 0.0365,
-    "openEqualsPrevOpenShare": 0.0761,
-    "openInsidePrevRangeShare": 0.9864,
-    "closeEqualsOpenTwoAheadShare": 0.0921,
-    "gapOnBodySlope": -0.4276,
+    "continuousOpenShare": 0.0372,
+    "openEqualsPrevOpenShare": 0.077,
+    "openInsidePrevRangeShare": 0.9868,
+    "closeEqualsOpenTwoAheadShare": 0.0933,
+    "gapOnBodySlope": -0.4314,
     "medianGapToRange": 0.2941,
     "v2GapWithSignal": 0,
     "v2GapAgainstSignal": 420,
     "v2GapZero": 0,
     "v2EntryAtSignalClose": {
-     "n": 413,
-     "winRate": 0.1889,
+     "n": 411,
+     "winRate": 0.1922,
      "ci95": [
-      0.154,
-      0.2294
+      0.157,
+      0.2331
      ]
     }
    }
@@ -134,26 +134,26 @@
    "minutesSpanned": 86399,
    "duplicates": 0,
    "invalidRows": 0,
-   "first": "2026-09-29T11:59:00.000Z",
-   "last": "2026-11-28T11:57:00.000Z",
+   "first": "2026-10-06T12:15:00.000Z",
+   "last": "2026-12-05T12:13:00.000Z",
    "feed": {
-    "weekendCandles": 23937,
-    "flatCandleShare": 0.0005,
-    "continuousOpenShare": 0.0508,
-    "openEqualsPrevOpenShare": 0.0638,
-    "openInsidePrevRangeShare": 0.9811,
-    "closeEqualsOpenTwoAheadShare": 0.0705,
+    "weekendCandles": 23953,
+    "flatCandleShare": 0.0006,
+    "continuousOpenShare": 0.0513,
+    "openEqualsPrevOpenShare": 0.0642,
+    "openInsidePrevRangeShare": 0.9809,
+    "closeEqualsOpenTwoAheadShare": 0.0712,
     "gapOnBodySlope": -0.3618,
     "medianGapToRange": 0.2778,
     "v2GapWithSignal": 0,
-    "v2GapAgainstSignal": 400,
+    "v2GapAgainstSignal": 389,
     "v2GapZero": 0,
     "v2EntryAtSignalClose": {
-     "n": 394,
-     "winRate": 0.2386,
+     "n": 383,
+     "winRate": 0.2428,
      "ci95": [
-      0.1991,
-      0.2831
+      0.2026,
+      0.2882
      ]
     }
    }
@@ -163,26 +163,26 @@
    "minutesSpanned": 86399,
    "duplicates": 0,
    "invalidRows": 0,
-   "first": "2026-09-29T11:59:00.000Z",
-   "last": "2026-11-28T11:57:00.000Z",
+   "first": "2026-10-06T12:15:00.000Z",
+   "last": "2026-12-05T12:13:00.000Z",
    "feed": {
-    "weekendCandles": 23937,
+    "weekendCandles": 23953,
     "flatCandleShare": 0.0005,
-    "continuousOpenShare": 0.0599,
-    "openEqualsPrevOpenShare": 0.0731,
-    "openInsidePrevRangeShare": 0.9836,
-    "closeEqualsOpenTwoAheadShare": 0.0764,
-    "gapOnBodySlope": -0.3614,
+    "continuousOpenShare": 0.0591,
+    "openEqualsPrevOpenShare": 0.0715,
+    "openInsidePrevRangeShare": 0.9834,
+    "closeEqualsOpenTwoAheadShare": 0.0769,
+    "gapOnBodySlope": -0.3618,
     "medianGapToRange": 0.2857,
     "v2GapWithSignal": 0,
-    "v2GapAgainstSignal": 426,
+    "v2GapAgainstSignal": 408,
     "v2GapZero": 1,
     "v2EntryAtSignalClose": {
-     "n": 420,
-     "winRate": 0.2071,
+     "n": 404,
+     "winRate": 0.2178,
      "ci95": [
-      0.1711,
-      0.2485
+      0.1803,
+      0.2606
      ]
     }
    }
@@ -190,28 +190,28 @@
  },
  "v2": {
   "onTime": {
-   "n": 2333,
-   "signals": 2360,
-   "winRate": 0.159,
+   "n": 2310,
+   "signals": 2336,
+   "winRate": 0.1636,
    "ci95": [
-    0.1447,
-    0.1744
+    0.1491,
+    0.1793
    ],
-   "net": -1646.65,
-   "maxLosingStreak": 53,
-   "maxDrawdown": 1648.35
+   "net": -1610.7,
+   "maxLosingStreak": 40,
+   "maxDrawdown": 1610.7
   },
   "late": {
-   "n": 2304,
-   "signals": 2360,
-   "winRate": 0.5265,
+   "n": 2276,
+   "signals": 2336,
+   "winRate": 0.5246,
    "ci95": [
-    0.5061,
-    0.5468
+    0.5041,
+    0.5451
    ],
-   "net": -59.95,
+   "net": -67.1,
    "maxLosingStreak": 19,
-   "maxDrawdown": 110.05
+   "maxDrawdown": 107.6
   },
   "verdict": {
    "code": "LOSING",
@@ -229,172 +229,172 @@
     "coverage": 0.00873,
     "signals": 4551
    },
-   "diff": -0.3971,
-   "z": -31.45,
+   "diff": -0.3925,
+   "z": -30.96,
    "pValue": 0
   },
   "byPair": {
    "AUD/JPY": {
-    "n": 378,
-    "signals": 378,
-    "winRate": 0.1984,
+    "n": 392,
+    "signals": 392,
+    "winRate": 0.1964,
     "ci95": [
-     0.1613,
-     0.2416
+     0.1601,
+     0.2386
     ],
-    "net": -239.25,
+    "net": -249.55,
     "maxLosingStreak": 33,
-    "maxDrawdown": 240.1
+    "maxDrawdown": 249.55
    },
    "AUD/USD": {
-    "n": 464,
-    "signals": 476,
-    "winRate": 0.1875,
+    "n": 468,
+    "signals": 479,
+    "winRate": 0.1859,
     "ci95": [
-     0.1546,
-     0.2255
+     0.1533,
+     0.2236
     ],
-    "net": -303.05,
+    "net": -307.05,
     "maxLosingStreak": 32,
-    "maxDrawdown": 303.9
+    "maxDrawdown": 307.05
    },
    "EUR/JPY": {
-    "n": 259,
-    "signals": 259,
-    "winRate": 0.166,
+    "n": 247,
+    "signals": 247,
+    "winRate": 0.1943,
     "ci95": [
-     0.1257,
-     0.2162
+     0.1498,
+     0.2482
     ],
-    "net": -179.45,
-    "maxLosingStreak": 34,
-    "maxDrawdown": 179.45
+    "net": -158.2,
+    "maxLosingStreak": 16,
+    "maxDrawdown": 159.05
    },
    "EUR/USD": {
-    "n": 417,
+    "n": 416,
     "signals": 420,
-    "winRate": 0.1055,
+    "winRate": 0.1058,
     "ci95": [
-     0.0795,
-     0.1387
+     0.0797,
+     0.139
     ],
-    "net": -335.6,
+    "net": -334.6,
     "maxLosingStreak": 40,
-    "maxDrawdown": 335.6
+    "maxDrawdown": 334.6
    },
    "GBP/USD": {
-    "n": 396,
-    "signals": 400,
-    "winRate": 0.1616,
+    "n": 385,
+    "signals": 389,
+    "winRate": 0.1688,
     "ci95": [
-     0.1286,
-     0.2011
+     0.1347,
+     0.2095
     ],
-    "net": -277.6,
-    "maxLosingStreak": 30,
-    "maxDrawdown": 278.45
+    "net": -264.75,
+    "maxLosingStreak": 21,
+    "maxDrawdown": 264.75
    },
    "USD/CAD": {
-    "n": 419,
-    "signals": 427,
-    "winRate": 0.1384,
+    "n": 402,
+    "signals": 409,
+    "winRate": 0.1418,
     "ci95": [
-     0.1086,
-     0.1748
+     0.1111,
+     0.1793
     ],
-    "net": -311.7,
+    "net": -296.55,
     "maxLosingStreak": 31,
-    "maxDrawdown": 311.7
+    "maxDrawdown": 296.55
    }
   },
   "bySession": {
    "Asia 00-07": {
-    "n": 804,
-    "signals": 817,
-    "winRate": 0.1505,
+    "n": 746,
+    "signals": 755,
+    "winRate": 0.1729,
     "ci95": [
-     0.1274,
-     0.1769
+     0.1475,
+     0.2017
     ],
-    "net": -580.15,
+    "net": -507.35,
     "maxLosingStreak": 76,
-    "maxDrawdown": 580.15
+    "maxDrawdown": 509.05
    },
    "London 07-12": {
-    "n": 531,
-    "signals": 536,
-    "winRate": 0.1431,
+    "n": 558,
+    "signals": 565,
+    "winRate": 0.1398,
     "ci95": [
-     0.1159,
-     0.1755
+     0.1135,
+     0.171
     ],
-    "net": -390.4,
+    "net": -413.7,
     "maxLosingStreak": 31,
-    "maxDrawdown": 391.25
+    "maxDrawdown": 413.7
    },
    "London/NY 12-16": {
-    "n": 563,
-    "signals": 571,
-    "winRate": 0.1492,
+    "n": 571,
+    "signals": 579,
+    "winRate": 0.1524,
     "ci95": [
-     0.1222,
-     0.181
+     0.1252,
+     0.1842
     ],
-    "net": -407.6,
+    "net": -410.05,
     "maxLosingStreak": 45,
-    "maxDrawdown": 407.6
+    "maxDrawdown": 410.05
    },
    "New York 16-21": {
     "n": 435,
-    "signals": 436,
-    "winRate": 0.2069,
+    "signals": 437,
+    "winRate": 0.1931,
     "ci95": [
-     0.1715,
-     0.2474
+     0.1588,
+     0.2328
     ],
-    "net": -268.5,
+    "net": -279.6,
     "maxLosingStreak": 18,
-    "maxDrawdown": 270.2
+    "maxDrawdown": 279.6
    }
   },
   "byWeekPart": {
    "weekday": {
-    "n": 2333,
-    "signals": 2360,
-    "winRate": 0.159,
+    "n": 2310,
+    "signals": 2336,
+    "winRate": 0.1636,
     "ci95": [
-     0.1447,
-     0.1744
+     0.1491,
+     0.1793
     ],
-    "net": -1646.65,
-    "maxLosingStreak": 53,
-    "maxDrawdown": 1648.35
+    "net": -1610.7,
+    "maxLosingStreak": 40,
+    "maxDrawdown": 1610.7
    }
   }
  },
  "v3": {
   "onTime": {
-   "n": 1199,
-   "signals": 1255,
-   "winRate": 0.4629,
+   "n": 1192,
+   "signals": 1258,
+   "winRate": 0.453,
    "ci95": [
-    0.4348,
-    0.4912
+    0.425,
+    0.4814
    ],
-   "net": -172.25,
-   "maxLosingStreak": 21,
-   "maxDrawdown": 183.85
+   "net": -193,
+   "maxLosingStreak": 18,
+   "maxDrawdown": 196.9
   },
   "late": {
-   "n": 1228,
-   "signals": 1255,
-   "winRate": 0.5668,
+   "n": 1231,
+   "signals": 1258,
+   "winRate": 0.5735,
    "ci95": [
-    0.5389,
-    0.5942
+    0.5457,
+    0.6009
    ],
-   "net": 59.6,
-   "maxLosingStreak": 8,
+   "net": 75.1,
+   "maxLosingStreak": 9,
    "maxDrawdown": 36.45
   },
   "verdict": {
@@ -402,82 +402,82 @@
    "text": "Naye data par yeh version break-even se pakke taur par neeche hai — is par paisa na lagayein."
   },
   "vsV2": {
-   "diff": 0.3039,
-   "z": 19.45,
+   "diff": 0.2894,
+   "z": 18.45,
    "pValue": 0
   },
   "byPair": {
    "AUD/JPY": {
-    "n": 349,
-    "signals": 349,
-    "winRate": 0.5559,
+    "n": 354,
+    "signals": 354,
+    "winRate": 0.5226,
     "ci95": [
-     0.5034,
-     0.6071
+     0.4706,
+     0.5741
     ],
-    "net": 9.9,
+    "net": -11.75,
     "maxLosingStreak": 9,
-    "maxDrawdown": 24.95
+    "maxDrawdown": 30.65
    },
    "AUD/USD": {
-    "n": 238,
-    "signals": 263,
-    "winRate": 0.5966,
+    "n": 229,
+    "signals": 261,
+    "winRate": 0.5721,
     "ci95": [
-     0.5333,
-     0.657
+     0.5073,
+     0.6344
     ],
-    "net": 24.7,
+    "net": 13.35,
     "maxLosingStreak": 8,
-    "maxDrawdown": 12.9
+    "maxDrawdown": 11.05
    },
    "EUR/JPY": {
-    "n": 219,
-    "signals": 219,
-    "winRate": 0.3105,
+    "n": 218,
+    "signals": 218,
+    "winRate": 0.3165,
     "ci95": [
-     0.2529,
-     0.3746
+     0.2584,
+     0.381
     ],
-    "net": -93.2,
+    "net": -90.35,
     "maxLosingStreak": 13,
-    "maxDrawdown": 94.05
+    "maxDrawdown": 91
    },
    "EUR/USD": {
-    "n": 76,
-    "signals": 90,
-    "winRate": 0.1447,
+    "n": 71,
+    "signals": 85,
+    "winRate": 0.169,
     "ci95": [
-     0.0828,
-     0.2409
+     0.0994,
+     0.2726
     ],
-    "net": -55.65,
+    "net": -48.8,
     "maxLosingStreak": 11,
-    "maxDrawdown": 56.5
+    "maxDrawdown": 48.8
    },
    "GBP/USD": {
-    "n": 250,
-    "signals": 264,
-    "winRate": 0.392,
+    "n": 247,
+    "signals": 263,
+    "winRate": 0.3846,
     "ci95": [
-     0.3336,
-     0.4537
+     0.3262,
+     0.4466
     ],
-    "net": -68.7,
+    "net": -71.25,
     "maxLosingStreak": 11,
-    "maxDrawdown": 71.25
+    "maxDrawdown": 72.05
    },
    "USD/CAD": {
-    "n": 67,
-    "signals": 70,
-    "winRate": 0.6269,
+    "n": 73,
+    "signals": 77,
+    "winRate": 0.6575,
     "ci95": [
-     0.5072,
-     0.7328
+     0.5433,
+     0.7561
     ],
-    "net": 10.7,
-    "maxLosingStreak": 3,
-    "maxDrawdown": 5.75
+    "net": 15.8,
+    "maxLosingStreak": 2,
+    "maxDrawdown": 3.45
    }
   }
  }
